@@ -28,6 +28,6 @@ English | [中文](快速开始)
 - IDEA’s Run tool window shows “Intercept Wave Mock Server” with color logs
 - Visit `http://localhost:8888/` for a JSON welcome/status page
 
-For details, see [[Configuration-Guide-en]], [[Path-Matching-en]], and [[Config-and-Migration-en]].
+For details, see [[Configuration-Guide]], [[Path-Matching]], and [[Config-and-Migration]].
 
-Back to [[Home-en]].
+Back to [[Home]].

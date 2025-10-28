@@ -47,6 +47,6 @@ fetch('http://localhost:8888/api/posts').then(r => r.json())
 ## 6) Multi-Environment
 - Create groups for dev/test/staging and switch easily
 
-See also [[Advanced-Features-en]].
+See also [[Advanced-Features]].
 
-Back to [[Home-en]].
+Back to [[Home]].

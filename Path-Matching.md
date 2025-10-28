@@ -23,4 +23,5 @@ You can use wildcards in mock API `path`. `stripPrefix` and `interceptPrefix` be
 - `/a/b/**` does not match `/a/b` itself; add an exact `/a/b` if needed
 - With “Strip Prefix” enabled, write `path` using the stripped path
 
-Back to [[Home-en]].
+Back to [[Home]].
+

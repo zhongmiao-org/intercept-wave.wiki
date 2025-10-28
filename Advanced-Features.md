@@ -27,6 +27,6 @@ When no mock matches:
 - Color logs with timestamps, method, path, mock vs. proxy
 - With multiple services, logs include the group name (e.g., `[User Service] ➤ GET /api/user`)
 
-See also [[Welcome-Page-en]] and [[Use-Cases-en]].
+See also [[Welcome-Page]] and [[Use-Cases]].
 
-Back to [[Home-en]].
+Back to [[Home]].

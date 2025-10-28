@@ -26,4 +26,4 @@ With mock configs:
 
 Fields and implementation details are documented in the repository’s `WELCOME_PAGE.md`.
 
-Back to [[Home-en]].
+Back to [[Home]].

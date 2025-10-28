@@ -8,13 +8,13 @@ English | [中文](常见问题)
 ## API not mocked?
 - Ensure the path matches exactly and the mock row is enabled
 - Check if “Strip Prefix” is enabled; you may need to adjust `path`
-- Review wildcards and priority in [[Path-Matching-en]]
+- Review wildcards and priority in [[Path-Matching]]
 
 ## Where to view request logs?
 - After starting a service, the Run tool window shows “Intercept Wave Mock Server” with real-time color logs
 
 ## HTTPS supported?
-- Currently HTTP only; HTTPS is on the [[Roadmap-en]]
+- Currently HTTP only; HTTPS is on the [[Roadmap]]
 
 ## How does the Global Cookie work?
 - Set cookie at the group level, then check “Use Global Cookie” in the mock
@@ -23,4 +23,4 @@ English | [中文](常见问题)
 ## Do I need to restart after config changes?
 - Running services are stopped automatically to apply changes; start again if needed
 
-Back to [[Home-en]].
+Back to [[Home]].

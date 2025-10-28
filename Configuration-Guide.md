@@ -32,6 +32,6 @@ When no enabled mock rule matches:
 - The request is forwarded to the Base URL (method, headers, User-Agent, body, cookies preserved)
 - CORS headers are added automatically
 
-See [[Path-Matching-en]] for matching details.
+See [[Path-Matching]] for matching details.
 
-Back to [[Home-en]].
+Back to [[Home]].

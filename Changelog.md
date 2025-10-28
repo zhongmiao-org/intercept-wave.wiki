@@ -15,4 +15,4 @@ See the full, up-to-date changelog in the repository `CHANGELOG.md`.
 - Auto-migrate config v1 → v2 with backup
 - Color logs in Run tool window and a JSON welcome page at server root
 
-Back to [[Home-en]].
+Back to [[Home]].

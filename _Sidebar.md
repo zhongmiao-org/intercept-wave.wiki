@@ -1,29 +1,29 @@
 ## Languages
-- [[Home-en|English]]
+- [[Home|English]]
 - [[首页|中文]]
 
 ---
 
 ## English
-- [[Home-en|Overview]]
-- [[Installation-en]]
-- [[Quick-Start-en]]
-- [[Configuration-Guide-en]]
-- [[Path-Matching-en]]
-- [[Config-and-Migration-en]]
-- [[Use-Cases-en]]
-- [[Advanced-Features-en]]
-- [[Welcome-Page-en]]
-- [[FAQ-en]]
-- [[Developer-Guide-en]]
-- [[Contributing-en]]
-- [[Changelog-en]]
-- [[Roadmap-en]]
+- [[Home]]
+- [[Installation]]
+- [[Quick-Start]]
+- [[Configuration-Guide]]
+- [[Path-Matching]]
+- [[Config-and-Migration]]
+- [[Use-Cases]]
+- [[Advanced-Features]]
+- [[Welcome-Page]]
+- [[FAQ]]
+- [[Developer-Guide]]
+- [[Contributing]]
+- [[Changelog]]
+- [[Roadmap]]
 
 ---
 
 ## 中文
-- [[首页|总览]]
+- [[首页]]
 - [[安装]]
 - [[快速开始]]
 - [[配置指南]]

@@ -45,6 +45,6 @@ Project root:
 - A `config.json.backup` is created in the same folder
 - The migrated configuration becomes the “Default Group”; no manual action needed
 
-See [[Configuration-Guide-en]] and [[Path-Matching-en]] for details.
+See [[Configuration-Guide]] and [[Path-Matching]] for details.
 
-Back to [[Home-en]].
+Back to [[Home]].

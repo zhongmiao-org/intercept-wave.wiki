@@ -38,6 +38,6 @@ src/main/kotlin/org/zhongmiao/interceptwave/
 src/main/resources/META-INF/plugin.xml
 ```
 
-See [[Contributing-en]] or repository `CONTRIBUTING.md` for full workflow and style.
+See [[Contributing]] or repository `CONTRIBUTING.md` for full workflow and style.
 
-Back to [[Home-en]].
+Back to [[Home]].
