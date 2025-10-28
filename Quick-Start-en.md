@@ -1,4 +1,4 @@
-English | [中文](../zh/Quick-Start)
+English | [中文](快速开始)
 
 # Quick Start
 
@@ -28,6 +28,6 @@ English | [中文](../zh/Quick-Start)
 - IDEA’s Run tool window shows “Intercept Wave Mock Server” with color logs
 - Visit `http://localhost:8888/` for a JSON welcome/status page
 
-For details, see [[en/Configuration-Guide]], [[en/Path-Matching]], and [[en/Config-and-Migration]].
+For details, see [[Configuration-Guide-en]], [[Path-Matching-en]], and [[Config-and-Migration-en]].
 
-Back to [[en/Home]].
+Back to [[Home-en]].

@@ -1,4 +1,4 @@
-English | [中文](../zh/Changelog)
+English | [中文](更新日志)
 
 # Changelog
 
@@ -15,4 +15,4 @@ See the full, up-to-date changelog in the repository `CHANGELOG.md`.
 - Auto-migrate config v1 → v2 with backup
 - Color logs in Run tool window and a JSON welcome page at server root
 
-Back to [[en/Home]].
+Back to [[Home-en]].

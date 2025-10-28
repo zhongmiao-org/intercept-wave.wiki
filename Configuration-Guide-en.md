@@ -1,4 +1,4 @@
-English | [中文](../zh/Configuration-Guide)
+English | [中文](配置指南)
 
 # Configuration Guide
 
@@ -32,6 +32,6 @@ When no enabled mock rule matches:
 - The request is forwarded to the Base URL (method, headers, User-Agent, body, cookies preserved)
 - CORS headers are added automatically
 
-See [[en/Path-Matching]] for matching details.
+See [[Path-Matching-en]] for matching details.
 
-Back to [[en/Home]].
+Back to [[Home-en]].

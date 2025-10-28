@@ -1,4 +1,4 @@
-English | [中文](../zh/Welcome-Page)
+English | [中文](欢迎页面)
 
 # Welcome Page
 
@@ -26,4 +26,4 @@ With mock configs:
 
 Fields and implementation details are documented in the repository’s `WELCOME_PAGE.md`.
 
-Back to [[en/Home]].
+Back to [[Home-en]].

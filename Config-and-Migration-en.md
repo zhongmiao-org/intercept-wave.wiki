@@ -1,4 +1,4 @@
-English | [中文](../zh/Config-and-Migration)
+English | [中文](配置文件与迁移)
 
 # Config Files & Migration
 
@@ -45,6 +45,6 @@ Project root:
 - A `config.json.backup` is created in the same folder
 - The migrated configuration becomes the “Default Group”; no manual action needed
 
-See [[en/Configuration-Guide]] and [[en/Path-Matching]] for details.
+See [[Configuration-Guide-en]] and [[Path-Matching-en]] for details.
 
-Back to [[en/Home]].
+Back to [[Home-en]].

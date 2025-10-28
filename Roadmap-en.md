@@ -1,4 +1,4 @@
-English | [中文](../zh/Roadmap)
+English | [中文](路线图)
 
 # Roadmap
 
@@ -12,4 +12,4 @@ Planned items (from README/CHANGELOG):
 
 For the latest status, see repository `CHANGELOG.md` and Issues/Projects.
 
-Back to [[en/Home]].
+Back to [[Home-en]].

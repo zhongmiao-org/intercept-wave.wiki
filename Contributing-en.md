@@ -1,4 +1,4 @@
-English | [中文](../zh/Contributing)
+English | [中文](贡献指南)
 
 # Contributing
 
@@ -14,4 +14,4 @@ Branches & commits:
 
 See the repository `CONTRIBUTING.md` for full details.
 
-Back to [[en/Home]].
+Back to [[Home-en]].

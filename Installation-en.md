@@ -1,4 +1,4 @@
-English | [中文](../zh/Installation)
+English | [中文](安装)
 
 # Installation
 
@@ -21,4 +21,4 @@ Choose any of the following methods:
 
 Tip: If search temporarily cannot find the plugin in Marketplace, use the manual install.
 
-Back to [[en/Home]].
+Back to [[Home-en]].

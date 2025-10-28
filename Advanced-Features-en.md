@@ -1,4 +1,4 @@
-English | [中文](../zh/Advanced-Features)
+English | [中文](高级功能)
 
 # Advanced Features
 
@@ -27,6 +27,6 @@ When no mock matches:
 - Color logs with timestamps, method, path, mock vs. proxy
 - With multiple services, logs include the group name (e.g., `[User Service] ➤ GET /api/user`)
 
-See also [[en/Welcome-Page]] and [[en/Use-Cases]].
+See also [[Welcome-Page-en]] and [[Use-Cases-en]].
 
-Back to [[en/Home]].
+Back to [[Home-en]].

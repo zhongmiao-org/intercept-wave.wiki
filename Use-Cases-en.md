@@ -1,4 +1,4 @@
-English | [中文](../zh/Use-Cases)
+English | [中文](使用场景)
 
 # Use Cases
 
@@ -47,6 +47,6 @@ fetch('http://localhost:8888/api/posts').then(r => r.json())
 ## 6) Multi-Environment
 - Create groups for dev/test/staging and switch easily
 
-See also [[en/Advanced-Features]].
+See also [[Advanced-Features-en]].
 
-Back to [[en/Home]].
+Back to [[Home-en]].

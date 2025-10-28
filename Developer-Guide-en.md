@@ -1,4 +1,4 @@
-English | [中文](../zh/Developer-Guide)
+English | [中文](开发者指南)
 
 # Developer Guide
 
@@ -38,6 +38,6 @@ src/main/kotlin/org/zhongmiao/interceptwave/
 src/main/resources/META-INF/plugin.xml
 ```
 
-See [[en/Contributing]] or repository `CONTRIBUTING.md` for full workflow and style.
+See [[Contributing-en]] or repository `CONTRIBUTING.md` for full workflow and style.
 
-Back to [[en/Home]].
+Back to [[Home-en]].
