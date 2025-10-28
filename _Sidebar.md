@@ -1,6 +1,6 @@
 ## Languages
-- [[Home|English]]
-- [[首页|中文]]
+- [[Home]]
+- [[首页]]
 
 ---
 
